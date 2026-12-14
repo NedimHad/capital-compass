@@ -17,7 +17,7 @@
         "3": "2bi0ahcFs17vIoODpDAR"
       },
       "short": "Short 'Parabolische Kurve': Sprechtext noch nicht erzeugt",
-      "hinweis": "Langformat vertont (je Teil 1 Take). ACHTUNG Lauf 2026-12-14: Die vorhandenen Takes (und vo/Teil_*.txt, script.py) nennen Autor und Buch mehrfach (Fahrplan, 'laut Autor', Name) – Verstoß gegen die feste Inhaltsregel. Nicht gerendert; Entscheidung von Nedim nötig (Neuvertonung freigeben oder so lassen). Download von elevenlabsusercontent.com scheitert mit 403 (Host nicht freigegeben). Short-VO noch nicht erzeugt; laut notes/episoden.md ist E02 inkl. Short bereits veröffentlicht – Status bitte prüfen."
+      "hinweis": "Langformat vertont (Take A je Teil). Wurde vor der Regel 'kein Autor/Buch' erstellt – Nedim: so rendern, keine Neuvertonung. Short-VO noch nicht erzeugt. Bisher blockiert: Download 403."
     },
     {
       "id": "E03_gleitende_durchschnitte",

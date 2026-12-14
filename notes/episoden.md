@@ -6,9 +6,10 @@ Regeln für alle Skripte:
 - Wo sinnvoll mit allgemein anerkanntem Wissen ergänzen (z. B. 50/200-Tage-Linie, Golden Cross), ohne erfundene Statistiken.
 - Keine Trefferquoten, Renditeversprechen oder Kauf-/Verkaufsempfehlungen. Signale immer als „Hinweis, kein Beweis“.
 - Pflicht-Disclaimer am Ende: keine Anlageberatung, Charts hypothetisch.
-- Bereits veröffentlicht: E01 Volumen bei Ausbrüchen (inkl. Range und Dreiecke), Short „Zähl bis drei“;
-  E02 Trendwende (6 Umkehrmuster, Flatline, Chaos, Parabel, Marktphasen), Short „Parabolische Kurve“.
-  Darauf verweisen ist erlaubt („wie im Video zu …“).
+- Bereits produziert: E01 Volumen bei Ausbrüchen (inkl. Range und Dreiecke), Short „Zähl bis drei“.
+  E02 Trendwende (6 Umkehrmuster, Flatline, Chaos, Parabel, Marktphasen): Langformat vertont, aber noch NICHT gerendert/veröffentlicht;
+  Short „Parabolische Kurve“ noch nicht vertont. E02 wurde vor der Regel „kein Autor/Buch“ vertont und wird bewusst so gerendert.
+  Auf E01/E02 verweisen ist erlaubt („wie im Video zu …“).
 
 ---
 
