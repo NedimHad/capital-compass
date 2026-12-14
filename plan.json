@@ -1,0 +1,83 @@
+{
+  "hinweis": "status: offen | audio_erzeugt | fertig | veroeffentlicht. Der Lauf nimmt zuerst audio_erzeugt, dann die erste offene Episode.",
+  "episoden": [
+    {
+      "id": "E01_volumen",
+      "thema": "Volumen bei Ausbrüchen",
+      "status": "fertig"
+    },
+    {
+      "id": "E02_trendwende",
+      "thema": "Trendwende erkennen",
+      "status": "audio_erzeugt",
+      "flow_id": "r1uUUXVGoj30epiq7xFH",
+      "sessions": {
+        "1": "HMiPVAeVpY3WrrMnxjol",
+        "2": "ftBtLnjr1tICRqVcFNgi",
+        "3": "2bi0ahcFs17vIoODpDAR"
+      },
+      "short": "Short 'Parabolische Kurve': Sprechtext noch nicht erzeugt",
+      "hinweis": "Langformat fertig vertont (Take A je Teil). Short-VO fehlt noch."
+    },
+    {
+      "id": "E03_gleitende_durchschnitte",
+      "thema": "Gleitende Durchschnitte",
+      "status": "offen"
+    },
+    {
+      "id": "E04_golden_cross",
+      "thema": "Golden Cross, Death Cross, Doppeldurchbruch",
+      "status": "offen"
+    },
+    {
+      "id": "E05_marktphasen",
+      "thema": "Marktphasen und Anlagestil",
+      "status": "offen"
+    },
+    {
+      "id": "E06_range_trading",
+      "thema": "Seitwärtsrange traden",
+      "status": "offen"
+    },
+    {
+      "id": "E07_dreiecke",
+      "thema": "Dreiecke als Fortsetzungsmuster",
+      "status": "offen"
+    },
+    {
+      "id": "E08_trader_typ",
+      "thema": "Aktiv, mittelfristig oder Buy & Hold",
+      "status": "offen"
+    },
+    {
+      "id": "E09_buy_and_hold",
+      "thema": "Buy & Hold: wann verkaufen",
+      "status": "offen"
+    },
+    {
+      "id": "E10_chart_tools",
+      "thema": "Kostenlose Chart-Tools",
+      "status": "offen"
+    },
+    {
+      "id": "E11_geschlossene_fonds",
+      "thema": "Geschlossene Fonds mit Abschlag",
+      "status": "offen"
+    },
+    {
+      "id": "E12_vorzugsaktien",
+      "thema": "Vorzugsaktien",
+      "status": "offen"
+    },
+    {
+      "id": "E13_reits",
+      "thema": "REITs",
+      "status": "offen"
+    },
+    {
+      "id": "E14_chart_test",
+      "thema": "Der große Chart-Test",
+      "status": "offen"
+    }
+  ]
+}
