@@ -5,7 +5,7 @@ Jeder Lauf startet ohne Vorwissen. Alles Nötige steht hier, in `plan.json`, `no
 
 ## Feste Parameter
 - Kanal: Capital Compass, @CapitalCompass_DE, deutschsprachig, Zielgruppe Einsteiger bis Fortgeschrittene in DACH.
-- Stimme: ElevenLabs-Klon „Ned“, voice_id `rR24NFW5F8hhHO1jHXzz`, Modell `eleven_v4`, `generations_count` = 2 (Take A wird gerendert).
+- Stimme: ElevenLabs-Klon „Ned“, voice_id `rR24NFW5F8hhHO1jHXzz`, Modell `eleven_v4`, `generations_count` = 1 (ein Take, Credit-Budget: Creator-Plan 130.300 Credits/Monat).
 - Formate pro Episode: 1 Langformat (8–11 Min.) + 1 Short (20–35 s).
 - Inhalt: **niemals Autor, Buch oder „laut Quelle“ erwähnen.** Alles als allgemeines Trading-Wissen in eigenen Worten.
   Keine Sätze oder Beispiele aus Vorlagen übernehmen, eigene hypothetische Charts. Keine erfundenen Zahlen, keine Trefferquoten,
@@ -59,10 +59,10 @@ Format wie in der Referenz-Episode:
 - Mit `creative_get_flow_run_status` warten, bis alles fertig ist (Abstand laut `poll_after_seconds`).
 
 ### 7. Download
-- Take A = erste Session je Aufruf. URLs aus `media[].url` in `/home/claude/runcfg/<EP>.json` schreiben: `{"1":…, "2":…, "3":…, "short":…}`.
+- Ein Take je Aufruf (generations_count 1). URLs aus `media[].url` in `/home/claude/runcfg/<EP>.json` schreiben: `{"1":…, "2":…, "3":…, "short":…}`.
 - `python3 /home/claude/gfx/fetch_vo.py <EP> /home/claude/runcfg/<EP>.json`
 - Bei 403: elevenlabsusercontent.com ist nicht freigegeben. Nicht umgehen. Nutzer informieren, Status `audio_erzeugt` lassen, Lauf beenden.
-- Weicht Take A um mehr als 15 % von Take B ab (Länge), Take B nehmen und das im Bericht erwähnen.
+- Ist ein Take offensichtlich fehlerhaft (Länge weicht > 20 % von der Schätzung ab), NICHT neu vertonen, sondern im Bericht melden.
 
 ### 8. Render (~4 Min.)
 - `python3 /home/claude/gfx/episode_long.py episodes/<EP> all`
