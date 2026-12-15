@@ -61,7 +61,9 @@ Format wie in der Referenz-Episode:
 ### 7. Download
 - Ein Take je Aufruf (generations_count 1). URLs aus `media[].url` in `/home/claude/runcfg/<EP>.json` schreiben: `{"1":…, "2":…, "3":…, "short":…}`.
 - `python3 /home/claude/gfx/fetch_vo.py <EP> /home/claude/runcfg/<EP>.json`
-- Bei 403: elevenlabsusercontent.com ist nicht freigegeben. Nicht umgehen. Nutzer informieren, Status `audio_erzeugt` lassen, Lauf beenden.
+- Scheitert der Download (z. B. 403): einmal mit den `fallback_download_url`s aus `generation_links` (storage.googleapis.com, von Nedim freigegeben) neu versuchen.
+  Diese URLs laufen nach ca. 2 Stunden ab, daher direkt vor dem Download frisch mit `creative_get_flow_run_status` holen.
+- Scheitert auch das (z. B. 403): Download nicht anders umgehen. Nutzer informieren, Status `audio_erzeugt` lassen, Lauf beenden.
 - Ist ein Take offensichtlich fehlerhaft (Länge weicht > 20 % von der Schätzung ab), NICHT neu vertonen, sondern im Bericht melden.
 
 ### 8. Render (~4 Min.)
