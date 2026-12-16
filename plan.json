@@ -17,7 +17,7 @@
         "3": "2bi0ahcFs17vIoODpDAR"
       },
       "short": "Short 'Parabolische Kurve': Sprechtext noch nicht erzeugt",
-      "hinweis": "Langformat vertont (Take A je Teil). Wurde vor der Regel 'kein Autor/Buch' erstellt – Nedim: so rendern, keine Neuvertonung. Short-VO noch nicht erzeugt (bewusst zurückgehalten, solange der Download blockiert ist). Download 403 am 2026-12-14 und 2026-12-15 (elevenlabsusercontent.com in den Netzwerkeinstellungen nicht freigegeben)."
+      "hinweis": "Langformat vertont (Take A je Teil). Wurde vor der Regel 'kein Autor/Buch' erstellt – Nedim: so rendern, keine Neuvertonung. Short-VO noch nicht erzeugt (bewusst zurückgehalten, solange der Download blockiert ist). Download 403 am 2026-12-14, 2026-12-15 und 2026-12-16 (elevenlabsusercontent.com nicht freigegeben). 2026-12-16 auch Fallback storage.googleapis.com vom Netzwerk-Proxy abgelehnt (403) – beide Domains müssen in den Claude-Netzwerkeinstellungen erlaubt werden."
     },
     {
       "id": "E03_gleitende_durchschnitte",
