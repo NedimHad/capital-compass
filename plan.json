@@ -23,7 +23,15 @@
     {
       "id": "E03_gleitende_durchschnitte",
       "thema": "Gleitende Durchschnitte",
-      "status": "offen"
+      "status": "audio_erzeugt",
+      "flow_id": "ZbPlBDNG1LvkTdJVfSQG",
+      "sessions": {
+        "1": "EEpAovSjrYyCvUR7XTrN",
+        "2": "8Xrr41vgjWhCguC8ILmm",
+        "3": "zmhUgMLV3k65cLewzBgs",
+        "short": "pL3LUYndZ6Noyjrc4BRG"
+      },
+      "hinweis": "Vertont 2026-12-16 (Long 3 Teile + Short 'Diese eine Linie')"
     },
     {
       "id": "E04_golden_cross",
