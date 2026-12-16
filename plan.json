@@ -9,7 +9,7 @@
     {
       "id": "E02_trendwende",
       "thema": "Trendwende erkennen",
-      "status": "audio_erzeugt",
+      "status": "fertig",
       "flow_id": "r1uUUXVGoj30epiq7xFH",
       "sessions": {
         "1": "HMiPVAeVpY3WrrMnxjol",
@@ -17,8 +17,11 @@
         "3": "2bi0ahcFs17vIoODpDAR",
         "short": "9XJtd6KyphaQvvDZo3og"
       },
-      "short": "Short 'Parabolische Kurve' vertont 2026-12-16 (Session 9XJtd6KyphaQvvDZo3og)",
-      "hinweis": "Langformat vertont (Take A je Teil). Wurde vor der Regel 'kein Autor/Buch' erstellt – Nedim: so rendern, keine Neuvertonung. Download funktioniert seit 2026-12-16 abends wieder. Short-VO am 2026-12-16 erzeugt."
+      "short": "Short 'Parabolische Kurve' vertont und gerendert 2026-12-16",
+      "hinweis": "Gerendert und ausgeliefert 2026-12-16. Wurde vor der Regel 'kein Autor/Buch' vertont (Nedim: so rendern).",
+      "datum": "2026-12-16",
+      "laufzeit_long_s": 584.6,
+      "laufzeit_short_s": 22.6
     },
     {
       "id": "E03_gleitende_durchschnitte",

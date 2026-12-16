@@ -8,6 +8,8 @@ Alternativen:
 
 
 BESCHREIBUNG
+#Trendwende #Chartanalyse #Trading
+
 Die meisten Anleger verlieren ihr Geld nicht mitten im Trend, sondern an seinem Ende. In diesem Video lernst du die sechs wichtigsten Umkehrformationen: drei, die ein Hoch ankündigen, und drei, die einen Boden ankündigen. Dazu die Psychologie dahinter – wer kauft, wer verkauft und warum.
 
 Du lernst:
@@ -24,25 +26,36 @@ Grundlage: Clifford Pistolese, „Technical Analysis for the Rest of Us“ (2006
 
 KAPITEL
 0:00 Warum Trends genau dann am gefährlichsten sind
-0:44 Das Grundprinzip: Wann ein Trend wirklich gilt
-1:45 Kopf-Schulter-Formation
+0:42 Das Grundprinzip: Wann ein Trend wirklich gilt
+1:44 Kopf-Schulter-Formation
 2:46 Doppeltop
 3:33 Untertassen-Top
-4:10 Umgekehrte Kopf-Schulter
+4:11 Umgekehrte Kopf-Schulter
 4:55 Doppelboden
-5:32 Untertassen-Boden
-6:06 Drei Charts, bei denen du die Finger lässt
-6:39 Das große Bild: Marktphasen
+5:34 Untertassen-Boden
+6:04 Drei Charts, bei denen du die Finger lässt
+6:38 Das große Bild: Marktphasen
 7:10 Die Trendwende-Checkliste
-7:38 Drei typische Fehler
-8:09 Grenzen der Methode
+7:39 Drei typische Fehler
+8:11 Grenzen der Methode
 8:31 Teste dich selbst
-8:58 Fazit
+8:59 Fazit
 
 ⚠️ Kein Video auf diesem Kanal ist Anlageberatung. Die Inhalte dienen ausschließlich Bildungszwecken. Jedes Chartmuster kann scheitern – investiere nur, was du verlieren kannst.
 
-#Trading #TechnischeAnalyse #Chartanalyse #Trendwende #KopfSchulter #Börse
+#Trading #TechnischeAnalyse #Chartanalyse #Trendwende #KopfSchulter #Doppeltop #Doppelboden #Börse #Aktien #ChartPatterns
+
+TAGS
+Trendwende erkennen, Umkehrformationen, Kopf-Schulter-Formation, Doppeltop, Doppelboden, Untertassen-Top, Untertassen-Boden, Rounding Bottom, Chartmuster, Chartanalyse, technische Analyse, Trading für Anfänger, Börse lernen, Aktien, Trend bestätigen, Distribution, Akkumulation, Capital Compass
+
+ANGEPINNTER KOMMENTAR
+Welches der sechs Muster siehst du am häufigsten in deinen Charts? 👇 Und denk dran: Ein Umkehrmuster ist ein Hinweis, kein Beweis – bestätigt ist die Wende erst, wenn der neue Trend steht. (Keine Anlageberatung.)
 
 
-HINWEIS ZU DEN KAPITELMARKEN
-Vorläufig, berechnet aus den echten Längen von Teil 1 (Take A, 203,5 s), Teil 2 (Take A, 212,3 s) und Teil 3 (Take A, 129,8 s) plus 5 s Intro. Die exakten Zeiten schreibt der finale Render in Kapitelmarken.txt – Abweichung erfahrungsgemäß wenige Sekunden.
+===== SHORT =====
+TITEL
+Senkrecht ist kein Kaufsignal #shorts
+
+BESCHREIBUNG
+Ein Chart, der fast senkrecht steigt, zeigt eher Spekulation als Stärke. Mehr zu Trendwenden im Langvideo auf dem Kanal. Keine Anlageberatung, hypothetisches Beispiel.
+#shorts #Trading #Chartanalyse #ParabolischeKurve #Börse
