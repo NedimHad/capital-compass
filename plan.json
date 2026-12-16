@@ -26,7 +26,7 @@
     {
       "id": "E03_gleitende_durchschnitte",
       "thema": "Gleitende Durchschnitte",
-      "status": "audio_erzeugt",
+      "status": "fertig",
       "flow_id": "ZbPlBDNG1LvkTdJVfSQG",
       "sessions": {
         "1": "EEpAovSjrYyCvUR7XTrN",
@@ -34,7 +34,10 @@
         "3": "zmhUgMLV3k65cLewzBgs",
         "short": "pL3LUYndZ6Noyjrc4BRG"
       },
-      "hinweis": "Vertont 2026-12-16 (Long 3 Teile + Short 'Diese eine Linie')"
+      "hinweis": "Vertont, gerendert und ausgeliefert 2026-12-16 (Long 3 Teile + Short 'Diese eine Linie'). Credits E03: 4.534.",
+      "datum": "2026-12-16",
+      "laufzeit_long_s": 559.0,
+      "laufzeit_short_s": 18.4
     },
     {
       "id": "E04_golden_cross",
