@@ -216,3 +216,14 @@ for fn, cut, txt, col in (("S01_ueber_linie", 52, "Trend lebt", GREEN), ("S02_du
     fig.text(0.08, 0.04, HYPO, fontsize=15, color=MUTED)
     save(fig, fn + ".png")
 print("short ok")
+
+# ---------- Thumbnail-Grafik (ohne Beschriftungen) ----------
+full = series([(0, 40), (.35, 62), (.55, 70), (.70, 66), (.82, 58), (1, 50)], 120, 0.9, 11, 140)
+m = sma(full, 120); c = full[140:]; ml = m[140:]
+fig = plt.figure(figsize=(19.2, 10.8), dpi=100); ax = fig.add_axes([0.02, 0.08, 0.96, 0.84]); style(ax); ax.set_yticks([])
+candles(ax, c, 12, wick=0.7); ax.plot(ml, color=AMBER, lw=6, zorder=6)
+cross = next(i for i in range(60, len(c)) if c[i] < ml[i])
+ax.scatter([cross], [c[cross]], s=1400, facecolor="none", edgecolor=RED, lw=5, zorder=9)
+ax.set_ylim(min(c.min(), np.nanmin(ml)) - 4, c.max() + 4)
+save(fig, "T01_thumb.png")
+print("thumb ok")

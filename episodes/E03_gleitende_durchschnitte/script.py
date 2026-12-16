@@ -73,5 +73,5 @@ TITLE_SHORT = [
     "200-Tage-Linie in 30 Sekunden #shorts",
     "Über der Linie, dann darunter? Schau hin #shorts",
 ]
-THUMB = {"top": "200-TAGE", "bottom": "LINIE", "img": "E03_R01_hook_200", "accent": "amber", "badge": "4 SIGNALE",
+THUMB = {"top": "200-TAGE", "bottom": "LINIE", "img": "E03_T01_thumb", "accent": "amber", "badge": "4 SIGNALE",
          "focus": (0.62, 0.45)}
